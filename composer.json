@@ -35,12 +35,18 @@
                 "name": "fas fa-clock-rotate-left",
                 "backgroundColor": "#2563eb",
                 "color": "#fff"
-            }
+            },
+            "optional-dependencies": [
+                "ernestdefoe/bespoke"
+            ]
         }
     },
     "require-dev": {
         "flarum/phpstan": "^2.0",
         "flarum/testing": "^2.0"
+    },
+    "suggest": {
+        "ernestdefoe/bespoke": "The strip takes Bespoke's surface, border and radius when Bespoke is the active theme"
     },
     "scripts": {
         "test": [
