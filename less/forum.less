@@ -28,13 +28,13 @@
   // corner and letting the icon sit inline with the first words gives the
   // sentence the whole column, so it wraps like a sentence.
   .Since-strip-header {
-    padding-right: 20px; // the corner the dismiss button occupies
+    padding-inline-end: 20px; // the corner the dismiss button occupies
     font-weight: 600;
     line-height: 1.35;
   }
 
   .Since-strip-icon {
-    margin-right: 6px;
+    margin-inline-end: 6px;
     opacity: 0.7;
   }
 
@@ -52,7 +52,7 @@
   .Since-strip-dismiss.Button {
     position: absolute;
     top: 6px;
-    right: 6px;
+    inset-inline-end: 6px;
     width: max-content;
     min-width: 0;
     padding: 2px 5px;
@@ -91,7 +91,7 @@
   }
 
   .Since-strip-who {
-    margin-right: 5px;
+    margin-inline-end: 5px;
     font-weight: 600;
   }
 
@@ -105,14 +105,14 @@
     width: auto; // the same sidebar full-width rule as the dismiss button
     padding: 6px 0 0;
     font-size: 90%;
-    text-align: left;
+    text-align: start;
   }
 }
 
 // A quiet mark on the post itself. Loud enough to find when you are looking for
 // it, quiet enough that a thread full of edits is still readable.
 .Since-badge {
-  margin-left: 6px;
+  margin-inline-start: 6px;
   padding: 1px 6px;
   border-radius: 10px;
   background: var(--control-bg);
